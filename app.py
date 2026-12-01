@@ -6,3 +6,6 @@ Created on Tue Dec  1 23:27:07 2026
 """
 
 print("Hello")
+
+
+print('Hello')
